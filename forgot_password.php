@@ -22,9 +22,9 @@ if (isset($_POST['reset'])) {
             $mail = new PHPMailer(true);
             try {
                 $mail->isSMTP(); $mail->Host = 'smtp.gmail.com'; $mail->SMTPAuth = true;
-                $mail->Username = 'petmalumiguel@gmail.com'; $mail->Password = 'nlle fqta aooz dyvp';
+                $mail->Username = ''; $mail->Password = '';
                 $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS; $mail->Port = 587;
-                $mail->setFrom('petmalumiguel@gmail.com', 'System');
+                $mail->setFrom('', 'System');
                 $mail->addAddress($email); $mail->isHTML(true);
                 $mail->Subject = 'Reset Password';
                 $mail->Body = "<h3>Reset Request</h3><p>Click below:</p><a href='$link'>Reset Password</a>";
